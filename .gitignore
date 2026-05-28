@@ -1,0 +1,5 @@
+media/
+.env
+.env.production
+# *.sqlite3
+db.sqlite3
